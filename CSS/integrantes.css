@@ -1,0 +1,46 @@
+.foto{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.nome{
+    text-align: center;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    height: 60px;
+    background-color: black;
+}
+
+header a{
+    font-size: larger;
+    text-decoration: none;
+    padding: 15px;
+    color: rgb(250, 121, 29);
+}
+
+body{
+    background-color:   rgb(17, 17, 17);
+}
+
+p{
+    color: white;
+}
+
+h1{
+     color: rgb(250, 121, 29);
+}
+
+main{
+    padding: 20px;
+}
+
+h3{
+    color:  rgb(250, 121, 29);
+}

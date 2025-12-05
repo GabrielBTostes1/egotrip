@@ -1,0 +1,108 @@
+*{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #f5f5f5;
+}
+
+body h1{
+    color: rgb(250, 121, 29);
+}
+
+.img{
+    aspect-ratio: 16/7;
+     box-shadow: 0 5px 30px rgba(255, 111, 0, 0.2);
+}
+
+.imagem{
+    height: 100%;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    height: 60px;
+}
+
+header a{
+    font-size: larger;
+    text-decoration: none;
+    padding: 15px;
+    color: rgb(250, 121, 29);
+}
+
+main{
+    padding: 20px;
+}
+
+
+.card{
+    background-color: black;
+    box-shadow: 0 5px 30px rgba(255, 111, 0, 0.2);
+    width: 250px;
+    margin: 0 auto;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+    transition: 1s;
+    border: 1px solid rgb(221, 125, 60);
+}
+
+.cards{
+    padding: 30px;
+}
+
+.card:hover{
+    transform: scale(1.1);
+    transition: 1s;
+}
+
+.cards2{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    padding: 20px;
+    gap: 20px;
+}
+
+.cards3{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 20px;
+    gap: 20px;
+}
+
+
+.cards4{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 20px;
+    gap: 20px;
+}
+
+header img{
+    padding: 15px;
+}
+
+.integrantes a{
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.musicas a{
+   text-decoration: none;
+    color: aliceblue;  
+}
+
+.cards a{
+     text-decoration: none;
+     color: aliceblue; 
+}
+
+
+
+
+
